@@ -9,6 +9,7 @@ Today I work on a workflow-automation platform that runs large task graphs acros
 
 - [slow-api-rescue](https://github.com/syedasifat/slow-api-rescue) — five FastAPI + PostgreSQL performance fixes, each measured on 1,000,000 orders; OFFSET pagination 41× faster
 - [crash-safe-queue](https://github.com/syedasifat/crash-safe-queue) — a Redis Streams job queue measured under killed workers; lost jobs and duplicate applies go to 0
+- [resilient-service-kit](https://github.com/syedasifat/resilient-service-kit) — timeouts, retry budgets, circuit breaker, bulkhead and load shedding, each measured; outage retry load 3.35× → 1.05×
 
 **Data & backend**
 
