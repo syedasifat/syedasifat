@@ -1,25 +1,9 @@
 ## Hi, I'm Syeda Sifat Hasnain — Senior Software Engineer
 
-I build event-driven backends in Python and Rust, with a focus on distributed systems, performance and reliability.
-I have 6 years of experience. My current work is a distributed workflow-automation platform that executes large graphs of tasks across many worker pods.
-
-**I work on:**
-
-- API and database performance (PostgreSQL, MongoDB)
-- Reliable event processing (Redis Streams, Kafka)
-- Services that recover by themselves when a dependency fails
-- Load testing, chaos testing and capacity sizing
+6 years in software engineering. I build distributed backends in Python and Rust, on PostgreSQL, MongoDB, Redis and Kafka, with a focus on performance and reliability.
+Today I work on a workflow-automation platform that runs large task graphs across many worker pods.
 
 ### Projects
-
-**Backend & distributed systems** — runnable demos, each with a case study
-
-| Project | What it shows | Status |
-|---|---|---|
-| Slow API rescue | FastAPI + PostgreSQL performance bugs, fixed step by step with load-test numbers | In progress |
-| Crash-safe job queue | Redis Streams consumer groups, stuck-message reclaim, dead-letter stream | In progress |
-| Resilient service kit | Readiness gating, 503 load shedding, health-aware retries | Planned |
-| Kafka consumer-lag toolkit | Lag exporter, Grafana panel, causes and fixes | Planned |
 
 **Data & backend**
 
@@ -32,13 +16,6 @@ I have 6 years of experience. My current work is a distributed workflow-automati
 - [lipsync](https://github.com/syedasifat/lipsync) — Google TTS + Wav2Lip + GFPGAN lip-sync video pipeline
 - [deep-learning-model-evaluation](https://github.com/syedasifat/deep-learning-model-evaluation) — training and comparison of deep neural network models
 
-### Stack
-
-**Languages:** Python (asyncio, FastAPI), Rust
-**Data:** PostgreSQL, MongoDB, Redis
-**Messaging:** Redis Streams, Kafka, gRPC
-**Infra:** Docker, Kubernetes (EKS)
-
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/syeda-sifat-hasnain-5037ba193) · [Portfolio](https://syedasifat.github.io)
+[Portfolio](https://syedasifat.github.io) · [LinkedIn](https://www.linkedin.com/in/syeda-sifat-hasnain-5037ba193)
