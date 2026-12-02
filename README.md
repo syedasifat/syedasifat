@@ -5,6 +5,10 @@ Today I work on a workflow-automation platform that runs large task graphs acros
 
 ### Projects
 
+**Backend & distributed systems**
+
+- [slow-api-rescue](https://github.com/syedasifat/slow-api-rescue) — five FastAPI + PostgreSQL performance fixes, each measured on 1,000,000 orders; OFFSET pagination 41× faster
+
 **Data & backend**
 
 - [azure-cosmos-db](https://github.com/syedasifat/azure-cosmos-db) — bulk data generation and migration into Azure Cosmos DB
