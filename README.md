@@ -1,43 +1,43 @@
 ## Hi, I'm Syeda Sifat Hasnain — Senior Backend Engineer
 
-I build and fix **event-driven backends** that must not lose work and must not stall under load.
+I build event-driven backends in Python and Rust, with a focus on distributed systems, performance and reliability.
 I have 6 years of experience. My current work is a distributed workflow-automation platform that executes large graphs of tasks across many worker pods.
 
 **I work on:**
 
-- Slow APIs and slow database queries (PostgreSQL, MongoDB)
-- Background jobs and queues that lose or duplicate work (Redis Streams, Kafka, Celery)
-- Services that hang or crash when a dependency goes down
-- Load testing, profiling and capacity sizing before a launch
+- API and database performance (PostgreSQL, MongoDB)
+- Reliable event processing (Redis Streams, Kafka)
+- Services that recover by themselves when a dependency fails
+- Load testing, chaos testing and capacity sizing
 
-### Results from production work
+### Projects
 
-| Problem | Result |
-|---|---|
-| A dashboard metrics endpoint timed out on large tenants | **105 s → 1.7 ms** after a query and index redesign |
-| A Redis stream grew to **17.7M** unacknowledged messages and took the cluster down | Root cause found in the consumer; backlog cleared to **0** |
-| A PostgreSQL disk filled with **~700 GB** of WAL | Traced to a stalled replication slot; fixed and monitored |
-| Workers stalled when a database or cache restarted | Added health-aware retries, readiness gating and 503 load shedding |
-| Jobs stuck after a worker pod died mid-run | Built heartbeat scanners and checkpoint-based recovery |
+**Backend & distributed systems** — runnable demos, each with a case study
+
+| Project | What it shows | Status |
+|---|---|---|
+| Slow API rescue | FastAPI + PostgreSQL performance bugs, fixed step by step with load-test numbers | In progress |
+| Crash-safe job queue | Redis Streams consumer groups, stuck-message reclaim, dead-letter stream | In progress |
+| Resilient service kit | Readiness gating, 503 load shedding, health-aware retries | Planned |
+| Kafka consumer-lag toolkit | Lag exporter, Grafana panel, causes and fixes | Planned |
+
+**Data & backend**
+
+- [azure-cosmos-db](https://github.com/syedasifat/azure-cosmos-db) — bulk data generation and migration into Azure Cosmos DB
+- [TDD-Learning](https://github.com/syedasifat/TDD-Learning) — a temperature service built test-first from user stories
+
+**Machine learning**
+
+- [fabric-stain-detection-yolov3](https://github.com/syedasifat/fabric-stain-detection-yolov3) — fabric stain detection with YOLOv3, served through a REST API
+- [lipsync](https://github.com/syedasifat/lipsync) — Google TTS + Wav2Lip + GFPGAN lip-sync video pipeline
+- [deep-learning-model-evaluation](https://github.com/syedasifat/deep-learning-model-evaluation) — training and comparison of deep neural network models
 
 ### Stack
 
 **Languages:** Python (asyncio, FastAPI), Rust
 **Data:** PostgreSQL, MongoDB, Redis
-**Messaging:** Redis Streams, Kafka
-**Infra:** Docker, Kubernetes (EKS), gRPC
-**Practices:** profiling, load and chaos testing, observability
-
-### Portfolio
-
-See **[syedasifat.github.io](https://syedasifat.github.io)** for case studies and demo projects.
-
-### Earlier work (ML / AI, 2022–2023)
-
-- [fabric-stain-detection-yolov3](https://github.com/syedasifat/fabric-stain-detection-yolov3) — defect detection with YOLOv3
-- [MLOps-Basic-Pipeline](https://github.com/syedasifat/MLOps-Basic-Pipeline) — a basic MLOps training pipeline
-- [lipsync](https://github.com/syedasifat/lipsync) — lip-sync model experiments
-- [azure-cosmos-db](https://github.com/syedasifat/azure-cosmos-db) — Azure Cosmos DB with Python
+**Messaging:** Redis Streams, Kafka, gRPC
+**Infra:** Docker, Kubernetes (EKS)
 
 ### Contact
 
