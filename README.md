@@ -1,4 +1,4 @@
-## Hi, I'm Syeda Sifat Hasnain — Senior Backend Engineer
+## Hi, I'm Syeda Sifat Hasnain — Senior Software Engineer
 
 I build event-driven backends in Python and Rust, with a focus on distributed systems, performance and reliability.
 I have 6 years of experience. My current work is a distributed workflow-automation platform that executes large graphs of tasks across many worker pods.
