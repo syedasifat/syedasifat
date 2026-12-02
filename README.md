@@ -3,7 +3,7 @@
 I build and fix **event-driven backends** that must not lose work and must not stall under load.
 I have 6 years of experience. My current work is a distributed workflow-automation platform that executes large graphs of tasks across many worker pods.
 
-**I help teams with:**
+**I work on:**
 
 - Slow APIs and slow database queries (PostgreSQL, MongoDB)
 - Background jobs and queues that lose or duplicate work (Redis Streams, Kafka, Celery)
@@ -39,11 +39,6 @@ See **[syedasifat.github.io](https://syedasifat.github.io)** for case studies an
 - [lipsync](https://github.com/syedasifat/lipsync) — lip-sync model experiments
 - [azure-cosmos-db](https://github.com/syedasifat/azure-cosmos-db) — Azure Cosmos DB with Python
 
-### Hire me
-
-Available for freelance backend, performance and reliability work.
+### Contact
 
 [LinkedIn](https://www.linkedin.com/in/syeda-sifat-hasnain-5037ba193) · [Portfolio](https://syedasifat.github.io)
-<!-- Add your Upwork / Fiverr / LinkedIn links here, for example:
-[Upwork](https://www.upwork.com/freelancers/~YOUR_ID) · [Fiverr](https://www.fiverr.com/YOUR_HANDLE)
--->
