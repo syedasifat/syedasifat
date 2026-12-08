@@ -13,6 +13,7 @@ Today I work on a workflow-automation platform that runs large task graphs acros
 - [mini-dag-engine](https://github.com/syedasifat/mini-dag-engine) — a DAG engine on PostgreSQL under killed and paused workers; atomic claim, leases, fencing and fan-in counters take duplicate runs and stuck tasks to 0
 - [outbox-claim-check](https://github.com/syedasifat/outbox-claim-check) — transactional outbox, consumer dedup, outbox cleanup and claim check under killed processes; lost events and duplicate effects go to 0
 - [kafka-lag-toolkit](https://github.com/syedasifat/kafka-lag-toolkit) — a consumer-lag tool with a Prometheus exporter and five consumer fixes; peak lag 16.0 s → 0.9 s, lost messages after a crash 571 → 0
+- [trace-the-slowdown](https://github.com/syedasifat/trace-the-slowdown) — OpenTelemetry traces, Prometheus metrics and Grafana on an API and a Redis Streams worker; a diagnose step names the cause of a slowdown (database, backlog or retries) and named all three injected causes
 
 **Data & backend**
 
